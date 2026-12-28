@@ -1,0 +1,1231 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 9 0 R 11 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+[ 18 0 R 19 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 17 0 R
+/F1-1 20 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+[ 21 0 R 22 0 R ]
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+[ 24 0 R 25 0 R ]
+endobj
+13 0 obj
+<<
+/F1 14 0 R
+/F1-0 23 0 R
+/F2 15 0 R
+/F3 16 0 R
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/Length 7360
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.266667 .329412 .415686 rg
+BT 1 0 0 1 46.8 32.4 Tm (Informes de incidentes de ciberseguridad) Tj T* ET
+BT 1 0 0 1 560.752 32.4 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 52.8 718.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Falla DNS diagnosticada con tcpdump \(ICMP\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 714.8 cm
+Q
+q
+1 0 0 1 52.8 700.8 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Diagn\363stico de servicio DNS no disponible en UDP/53) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 694.8 cm
+Q
+q
+1 0 0 1 52.8 691.8 cm
+q
+2 w
+1 J
+.054902 .486275 .482353 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 52.8 682.8 cm
+Q
+q
+1 0 0 1 52.8 668.8 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .266667 .329412 .415686 rg (Autor:) Tj /F1 10 Tf ( David S. Vivian Sanchez  ) Tj (|) Tj (  Analista SOC nivel inicial  ) Tj (|) Tj (  Investigaci\363n de incidentes y an\341lisis de redes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 660.8 cm
+Q
+q
+1 0 0 1 46.8 555.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 105 518.4 -21 re f*
+1 1 1 rg
+n 0 84 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Campo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Detalle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Herramienta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (tcpdump) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Dominio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (www.yummyrecipesforme.com) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Servidor DNS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (203.0.113.2, puerto UDP 53) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Error) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (ICMP udp port 53 unreachable) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 105 m 518.4 105 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 105 l S
+n 518.4 0 m 518.4 105 l S
+n 0 84 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 122.4 0 m 122.4 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 526.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Resumen ejecutivo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 475.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 35 Tm /F1 10 Tf 15 TL -0.0805 Tw (Los clientes no pod\355an llegar al sitio porque el servidor DNS no respond\355a en el puerto UDP 53. ICMP solo entreg\363) Tj T* 0 Tw (el aviso de error; el protocolo afectado fue DNS, por lo que el navegador nunca recibi\363 la direcci\363n IP ni envi\363 la) Tj T* (petici\363n al sitio.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 446.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Escenario) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 410.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL -0.094118 Tw (Clientes reportaron el error destination port unreachable al visitar el sitio. Se analiz\363 la captura tcpdump del intento) Tj T* 0 Tw (de resoluci\363n para ubicar el punto exacto de falla.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 381.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Evidencia analizada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 291.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 84 518.4 -21 re f*
+1 1 1 rg
+n 0 63 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 42 518.4 -21 re f*
+1 1 1 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Elemento) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Detalle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Consulta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (DNS sobre UDP, ID 35084, registro A del dominio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Respuesta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (ICMP udp port 53 unreachable, repetido tres veces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Interpretaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Nadie escuchaba en UDP/53: servicio ca\355do o bloqueado) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 84 m 518.4 84 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 84 l S
+n 518.4 0 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 151.2 0 m 151.2 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 262.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (L\355nea de tiempo y an\341lisis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 151.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 105 518.4 -21 re f*
+1 1 1 rg
+n 0 84 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Paso) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Observaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (La consulta DNS sali\363 correctamente hacia 203.0.113.2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (El servidor respondi\363 con error ICMP de puerto inalcanzable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sin respuesta DNS no hubo IP del sitio ni petici\363n HTTPS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Siguiente diagn\363stico: servicio DNS ca\355do o cortafuegos bloqueando UDP/53) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 105 m 518.4 105 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 105 l S
+n 518.4 0 m 518.4 105 l S
+n 0 84 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 122.4 0 m 122.4 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 122.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Hallazgos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 101.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (La falla es de disponibilidad DNS, no necesariamente del servidor web.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 83.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (ICMP reporta el error; no es el protocolo que fall\363.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 65.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Causas posibles: ca\355da del servicio, mala configuraci\363n, bloqueo o DoS contra DNS.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(1) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Length 3154
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.266667 .329412 .415686 rg
+BT 1 0 0 1 46.8 32.4 Tm (Informes de incidentes de ciberseguridad) Tj T* ET
+BT 1 0 0 1 560.752 32.4 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 52.8 727.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Impacto) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 691.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL (Indisponibilidad del sitio para clientes por imposibilidad de resolver su nombre, aunque el servidor web pudiera) Tj T* (estar operativo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 662.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Remediaci\363n recomendada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 641.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Verificar estado del servicio DNS y reglas de cortafuegos para UDP/53.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 623.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Monitorear disponibilidad DNS con alertas tempranas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 605.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Considerar DNS redundante para evitar un \372nico punto de falla.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 576.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Marco de referencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 507.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 47 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Marco) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 47 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Aplicaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (NIST CSF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Detectar: an\341lisis de tr\341fico. Responder: diagn\363stico y siguiente paso.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Protocolos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (DNS sobre UDP/53; ICMP como mensajero de error) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 63 m 518.4 63 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 63 l S
+n 518.4 0 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 151.2 0 m 151.2 63 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 478.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Conclusi\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 442.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL -0.061176 Tw (Leer la captura campo por campo evita perseguir el problema equivocado: el aviso ICMP se\361ala con precisi\363n que) Tj T* 0 Tw (el servicio DNS no respond\355a.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 428.8 cm
+Q
+q
+1 0 0 1 52.8 427.2 cm
+q
+.6 w
+1 J
+.266667 .329412 .415686 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 52.8 412.2 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .266667 .329412 .415686 rg (Archivo fuente:) Tj /F1 10 Tf ( Informe_DNS_ICMP_tcpdump.docx) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(2) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Length 4716
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.6 722.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Anexo de referencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 718.8 cm
+Q
+q
+1 0 0 1 45.6 705.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Datos de captura tcpdump DNS/ICMP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 698.8 cm
+q
+2 w
+1 J
+.054902 .486275 .482353 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 672.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Tabla de referencia de la captura) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 522.3 cm
+q
+.058824 .164706 .266667 rg
+n 0 145.5 518.4 -15 re f*
+1 1 1 rg
+n 0 130.5 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 116 518.4 -14.5 re f*
+1 1 1 rg
+n 0 101.5 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 87 518.4 -14.5 re f*
+1 1 1 rg
+n 0 72.5 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 58 518.4 -14.5 re f*
+1 1 1 rg
+n 0 43.5 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 29 518.4 -14.5 re f*
+1 1 1 rg
+n 0 14.5 518.4 -14.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 133.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 7 Tf 9 TL (Campo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 133.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 7 Tf 9 TL (Dato capturado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 119 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Hora del reporte) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 119 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (1:24 p.m.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 104.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Cliente) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 104.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (192.51.100.15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Servidor DNS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (203.0.113.2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 75.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Transporte) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 75.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (UDP, puerto 53) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 61 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (ID de consulta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 61 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (35084) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Consulta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (A? yummyrecipesforme.com) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Respuesta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (ICMP: udp port 53 unreachable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 17.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Repeticiones) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 17.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (3 eventos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (Mensaje al cliente) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 6.5 Tf 8.5 TL (destination port unreachable) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.35 w
+n 0 145.5 m 518.4 145.5 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 145.5 l S
+n 518.4 0 m 518.4 145.5 l S
+n 0 130.5 m 518.4 130.5 l S
+n 0 116 m 518.4 116 l S
+n 0 101.5 m 518.4 101.5 l S
+n 0 87 m 518.4 87 l S
+n 0 72.5 m 518.4 72.5 l S
+n 0 58 m 518.4 58 l S
+n 0 43.5 m 518.4 43.5 l S
+n 0 29 m 518.4 29 l S
+n 0 14.5 m 518.4 14.5 l S
+n 129.6 0 m 129.6 145.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 496.3 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Lectura de banderas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 431.3 cm
+q
+.058824 .164706 .266667 rg
+n 0 60 518.4 -15 re f*
+1 1 1 rg
+n 0 45 518.4 -15 re f*
+.917647 .94902 .972549 rg
+n 0 30 518.4 -15 re f*
+1 1 1 rg
+n 0 15 518.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 48 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 7 Tf 9 TL (Elemento) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 48 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 7 Tf 9 TL (Interpretaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 33 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (35084+) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 33 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (ID de consulta con banderas UDP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 18 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (A?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 18 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (Consulta de registro A DNS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (ICMP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 7 Tf 9 TL (Mensajero del error; el servicio afectado es DNS en UDP/53) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.35 w
+n 0 60 m 518.4 60 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 60 l S
+n 518.4 0 m 518.4 60 l S
+n 0 45 m 518.4 45 l S
+n 0 30 m 518.4 30 l S
+n 0 15 m 518.4 15 l S
+n 129.6 0 m 129.6 60 l S
+Q
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+25 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(3) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 26
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000126 00000 n 
+0000000175 00000 n 
+0000000364 00000 n 
+0000000397 00000 n 
+0000000464 00000 n 
+0000000571 00000 n 
+0000000683 00000 n 
+0000000873 00000 n 
+0000000907 00000 n 
+0000001099 00000 n 
+0000001133 00000 n 
+0000001201 00000 n 
+0000001309 00000 n 
+0000001422 00000 n 
+0000001528 00000 n 
+0000001636 00000 n 
+0000009049 00000 n 
+0000009399 00000 n 
+0000009507 00000 n 
+0000012714 00000 n 
+0000013064 00000 n 
+0000013172 00000 n 
+0000017941 00000 n 
+trailer
+<<
+/Size 26
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+18291
+%%EOF

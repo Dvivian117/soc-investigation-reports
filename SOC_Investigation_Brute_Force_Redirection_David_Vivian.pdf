@@ -1,0 +1,1129 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 9 0 R 11 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+[ 18 0 R 19 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 17 0 R
+/F1-1 20 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+[ 21 0 R 22 0 R ]
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+[ 24 0 R 25 0 R ]
+endobj
+13 0 obj
+<<
+/F1 14 0 R
+/F1-0 23 0 R
+/F2 15 0 R
+/F3 16 0 R
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/Length 7587
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.266667 .329412 .415686 rg
+BT 1 0 0 1 46.8 32.4 Tm (Informes de incidentes de ciberseguridad) Tj T* ET
+BT 1 0 0 1 560.752 32.4 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 52.8 718.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Fuerza bruta y redirecci\363n maliciosa \227 tcpdump) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 714.8 cm
+Q
+q
+1 0 0 1 52.8 700.8 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (An\341lisis de tr\341fico DNS/HTTP y compromiso de sitio web) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 694.8 cm
+Q
+q
+1 0 0 1 52.8 691.8 cm
+q
+2 w
+1 J
+.054902 .486275 .482353 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 52.8 682.8 cm
+Q
+q
+1 0 0 1 52.8 668.8 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .266667 .329412 .415686 rg (Autor:) Tj /F1 10 Tf ( David S. Vivian Sanchez  ) Tj (|) Tj (  Analista SOC nivel inicial  ) Tj (|) Tj (  Investigaci\363n de incidentes y an\341lisis de redes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 660.8 cm
+Q
+q
+1 0 0 1 46.8 555.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 105 518.4 -21 re f*
+1 1 1 rg
+n 0 84 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Campo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Detalle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Herramienta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (tcpdump) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sitio leg\355timo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (yummyrecipesforme.com \267 203.0.113.22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Sitio falso) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (greatrecipesforme.com \267 192.0.2.17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Protocolos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (DNS UDP/53 y HTTP TCP/80) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 105 m 518.4 105 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 105 l S
+n 518.4 0 m 518.4 105 l S
+n 0 84 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 122.4 0 m 122.4 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 526.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Resumen ejecutivo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 475.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 35 Tm /F1 10 Tf 15 TL (Un ex empleado accedi\363 por fuerza bruta usando la contrase\361a predeterminada del administrador, inyect\363) Tj T* (JavaScript que induc\355a la descarga de un ejecutable y redirig\355a visitantes a un sitio falso con malware. La) Tj T* (secuencia se reconstruy\363 con el registro tcpdump.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 446.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Escenario) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 410.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL (Clientes reportaron que el sitio ped\355a descargar un archivo para actualizar el navegador y que despu\351s su equipo) Tj T* (se alent\363. El propietario ya no pod\355a entrar al panel de administraci\363n porque la contrase\361a hab\355a sido cambiada.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 381.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Evidencia analizada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 291.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 84 518.4 -21 re f*
+1 1 1 rg
+n 0 63 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 42 518.4 -21 re f*
+1 1 1 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Elemento) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 68 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Detalle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Causa ra\355z) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Contrase\361a de administrador predeterminada y ausencia de controles anti fuerza bruta) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Mecanismo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (JavaScript inyectado en el sitio leg\355timo y redirecci\363n a dominio falso) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Confirmaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Revisi\363n de c\363digo fuente confirm\363 el script a\361adido) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 84 m 518.4 84 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 84 l S
+n 518.4 0 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 151.2 0 m 151.2 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 262.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (L\355nea de tiempo y an\341lisis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 151.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 105 518.4 -21 re f*
+1 1 1 rg
+n 0 84 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Hora) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Observaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (14:18:32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (DNS ID 35084: yummyrecipesforme.com responde A 203.0.113.22; DNS funcion\363 bien) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (14:18:36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 47 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Handshake TCP al puerto 80 y GET /; carga el sitio ya comprometido) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (14:20:32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (DNS ID 21899: greatrecipesforme.com responde A 192.0.2.17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (14:25:29) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128.4 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Handshake TCP y GET / al sitio falso que contiene el malware) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 105 m 518.4 105 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 105 l S
+n 518.4 0 m 518.4 105 l S
+n 0 84 m 518.4 84 l S
+n 0 63 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 122.4 0 m 122.4 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 122.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Hallazgos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 101.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (El problema no fue DNS: resolvi\363 correctamente en ambas consultas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 83.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (La secuencia de dominios revela la redirecci\363n del sitio leg\355timo al falso.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 65.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (La debilidad de acceso permiti\363 modificar c\363digo y cambiar la contrase\361a.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(1) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Length 3438
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.266667 .329412 .415686 rg
+BT 1 0 0 1 46.8 32.4 Tm (Informes de incidentes de ciberseguridad) Tj T* ET
+BT 1 0 0 1 560.752 32.4 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 52.8 727.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Impacto) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 706.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 5 Tm /F1 10 Tf 15 TL (Compromiso de integridad del sitio, exposici\363n de visitantes a malware y p\351rdida de control administrativo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 677.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Remediaci\363n recomendada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 656.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Activar autenticaci\363n de dos factores en cuentas administrativas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 638.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Eliminar contrase\361as predeterminadas y aplicar pol\355ticas robustas con bloqueo por intentos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 620.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Retirar el JavaScript malicioso y restaurar c\363digo desde una copia confiable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 602.8 cm
+q
+BT 1 0 0 1 4 5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 5 Tm /F1 10 Tf 15 TL (Revisar cuentas, sesiones y cambios recientes; monitorear integridad de archivos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 573.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Marco de referencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 504.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 63 518.4 -21 re f*
+1 1 1 rg
+n 0 42 518.4 -21 re f*
+.917647 .94902 .972549 rg
+n 0 21 518.4 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 47 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Marco) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 47 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Aplicaci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F1 8.5 Tf 0 0 0 rg (MITRE ATT) Tj (&CK;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 26 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (T1110 Brute Force; T1189 Drive-by Compromise) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (NIST CSF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 157.2 5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Proteger: control de acceso. Responder: an\341lisis de causa ra\355z.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.4 w
+n 0 63 m 518.4 63 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 63 l S
+n 518.4 0 m 518.4 63 l S
+n 0 42 m 518.4 42 l S
+n 0 21 m 518.4 21 l S
+n 151.2 0 m 151.2 63 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 475.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Conclusi\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 439.8 cm
+q
+.101961 .101961 .101961 rg
+BT 1 0 0 1 0 20 Tm /F1 10 Tf 15 TL -0.060588 Tw (El tr\341fico parec\355a normal porque DNS y HTTP funcionaban; la evidencia decisiva fue la secuencia hacia el dominio) Tj T* 0 Tw (falso y el control de acceso d\351bil que origin\363 el compromiso.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 425.8 cm
+Q
+q
+1 0 0 1 52.8 424.2 cm
+q
+.6 w
+1 J
+.266667 .329412 .415686 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 52.8 409.2 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf .266667 .329412 .415686 rg (Archivo fuente:) Tj /F1 10 Tf ( tcpdump_traffic_log.docx) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(2) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/Length 5650
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 45.6 722.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (Anexo de referencia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 718.8 cm
+Q
+q
+1 0 0 1 45.6 705.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Registro tcpdump original) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 698.8 cm
+q
+2 w
+1 J
+.054902 .486275 .482353 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 672.8 cm
+q
+.058824 .164706 .266667 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Captura DNS/HTTP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 335.8 cm
+q
+.058824 .164706 .266667 rg
+n 0 332 518.4 -15 re f*
+1 1 1 rg
+n 0 317 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 302.5 518.4 -14.5 re f*
+1 1 1 rg
+n 0 288 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 265 518.4 -23 re f*
+1 1 1 rg
+n 0 242 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 219 518.4 -23 re f*
+1 1 1 rg
+n 0 196 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 173 518.4 -14.5 re f*
+1 1 1 rg
+n 0 158.5 518.4 -14.5 re f*
+.917647 .94902 .972549 rg
+n 0 144 518.4 -14.5 re f*
+1 1 1 rg
+n 0 129.5 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 106.5 518.4 -23 re f*
+1 1 1 rg
+n 0 83.5 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 60.5 518.4 -23 re f*
+1 1 1 rg
+n 0 37.5 518.4 -23 re f*
+.917647 .94902 .972549 rg
+n 0 14.5 518.4 -14.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 320 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 7 Tf 9 TL (L\355nea capturada) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 305.5 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:32.192571 IP your.machine.52444 > dns.google.domain: 35084+ A? yummyrecipesforme.com. \(24\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 291 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:32.204388 IP dns.google.domain > your.machine.52444: 35084 1/0/0 A 203.0.113.22 \(40\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 268 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:36.786501 IP your.machine.36086 > yummyrecipesforme.com.http: Flags [S], seq 2873951608, win 65495, options [mss) Tj T* (65495,sackOK,TS val 3302576859 ecr 0,nop,wscale 7], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 245 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:36.786517 IP yummyrecipesforme.com.http > your.machine.36086: Flags [S.], seq 3984334959, ack 2873951609, win 65483, options) Tj T* ([mss 65495,sackOK,TS val 3302576859 ecr 3302576859,nop,wscale 7], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 222 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:36.786529 IP your.machine.36086 > yummyrecipesforme.com.http: Flags [.], ack 1, win 512, options [nop,nop,TS val 3302576859) Tj T* (ecr 3302576859], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 199 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:36.786589 IP your.machine.36086 > yummyrecipesforme.com.http: Flags [P.], seq 1:74, ack 1, win 512, options [nop,nop,TS val) Tj T* (3302576859 ecr 3302576859], length 73: HTTP: GET / HTTP/1.1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 176 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:18:36.786595 IP yummyrecipesforme.com.http > your.machine.36086: Flags [.], ack 74, win 512, options [nop,nop,TS val 3302576859) Tj T* (ecr 3302576859], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 161.5 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (\205) Tj (<) Tj (a lot of traffic on the port 80) Tj (>) Tj (...) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 147 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:20:32.192571 IP your.machine.52444 > dns.google.domain: 21899+ A? greatrecipesforme.com. \(24\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 132.5 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:20:32.204388 IP dns.google.domain > your.machine.52444: 21899 1/0/0 A 192.0.2.17 \(40\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 109.5 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:25:29.576493 IP your.machine.56378 > greatrecipesforme.com.http: Flags [S], seq 1020702883, win 65495, options [mss) Tj T* (65495,sackOK,TS val 3302989649 ecr 0,nop,wscale 7], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 86.5 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:25:29.576510 IP greatrecipesforme.com.http > your.machine.56378: Flags [S.], seq 1993648018, ack 1020702884, win 65483, options) Tj T* ([mss 65495,sackOK,TS val 3302989649 ecr 3302989649,nop,wscale 7], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 63.5 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:25:29.576524 IP your.machine.56378 > greatrecipesforme.com.http: Flags [.], ack 1, win 512, options [nop,nop,TS val 3302989649) Tj T* (ecr 3302989649], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 40.5 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:25:29.576590 IP your.machine.56378 > greatrecipesforme.com.http: Flags [P.], seq 1:74, ack 1, win 512, options [nop,nop,TS val) Tj T* (3302989649 ecr 3302989649], length 73: HTTP: GET / HTTP/1.1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 17.5 cm
+q
+BT 1 0 0 1 0 10.5 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (14:25:29.576597 IP greatrecipesforme.com.http > your.machine.56378: Flags [.], ack 74, win 512, options [nop,nop,TS val 3302989649) Tj T* (ecr 3302989649], length 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+BT 1 0 0 1 0 2 Tm 8.5 TL /F3 6.5 Tf 0 0 0 rg (\205) Tj (<) Tj (a lot of traffic on the port 80) Tj (>) Tj (...) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.72549 .788235 .839216 RG
+.35 w
+n 0 332 m 518.4 332 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 332 l S
+n 518.4 0 m 518.4 332 l S
+n 0 317 m 518.4 317 l S
+n 0 302.5 m 518.4 302.5 l S
+n 0 288 m 518.4 288 l S
+n 0 265 m 518.4 265 l S
+n 0 242 m 518.4 242 l S
+n 0 219 m 518.4 219 l S
+n 0 196 m 518.4 196 l S
+n 0 173 m 518.4 173 l S
+n 0 158.5 m 518.4 158.5 l S
+n 0 144 m 518.4 144 l S
+n 0 129.5 m 518.4 129.5 l S
+n 0 106.5 m 518.4 106.5 l S
+n 0 83.5 m 518.4 83.5 l S
+n 0 60.5 m 518.4 60.5 l S
+n 0 37.5 m 518.4 37.5 l S
+n 0 14.5 m 518.4 14.5 l S
+Q
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+25 0 obj
+<<
+/Length 298
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.266667 0.329412 0.415686 rg
+1 1 1 rg
+n
+0 0 612 43.2 re
+f*
+0.266667 0.329412 0.415686 rg
+BT
+1 0 0 1 46.8 32.4 Tm
+(Informes de incidentes de ciberseguridad) Tj
+T*
+ET
+BT
+1 0 0 1 560.752 32.4 Tm
+(3) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 26
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000126 00000 n 
+0000000175 00000 n 
+0000000364 00000 n 
+0000000397 00000 n 
+0000000464 00000 n 
+0000000571 00000 n 
+0000000683 00000 n 
+0000000873 00000 n 
+0000000907 00000 n 
+0000001099 00000 n 
+0000001133 00000 n 
+0000001201 00000 n 
+0000001309 00000 n 
+0000001422 00000 n 
+0000001528 00000 n 
+0000001636 00000 n 
+0000009276 00000 n 
+0000009626 00000 n 
+0000009734 00000 n 
+0000013225 00000 n 
+0000013575 00000 n 
+0000013683 00000 n 
+0000019386 00000 n 
+trailer
+<<
+/Size 26
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+19736
+%%EOF
